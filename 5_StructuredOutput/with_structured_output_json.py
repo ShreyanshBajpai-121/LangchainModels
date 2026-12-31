@@ -87,7 +87,7 @@ result = structured_model.invoke(
 )
 
 print(result)
-
+ 
 
 
 

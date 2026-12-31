@@ -21,4 +21,6 @@ query='tell me about virat kohli'
 doc_embeddings=embedding.embed_documents(documents)
 query_embedding=embedding.embed_query(query)
 
-scores=cosine_similarity([query_embedding],doc_embeddings)
+scores=cosine_similarity([query_embedding],doc_embeddings)[0]
+print(list(enumerate(scores)))
+
